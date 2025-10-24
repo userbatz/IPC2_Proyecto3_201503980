@@ -1,0 +1,18 @@
+
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GuateCloud — Frontend (Django)</title>
+<style>
+body{font-family:system-ui, Arial; margin:0; background:#0b1020; color:#e9ecf1}
+header,footer{background:#0f1530; padding:1rem 1.2rem; border-bottom:1px solid #253156}
+a{color:#8ab4ff; text-decoration:none}
+.container{max-width:1100px; margin:1rem auto; padding:0 1rem}
+.card{background:#141a2e; border:1px solid #253156; border-radius:14px; padding:1rem; margin:.8rem 0}
+input,select{background:#0f1530; color:#e9ecf1; border:1px solid #253156; border-radius:8px; padding:.4rem .6rem}
+button{background:#8ab4ff; border:0; border-radius:8px; color:#001b3c; padding:.5rem .9rem; cursor:pointer}
+table{width:100%; border-collapse:collapse} th,td{border:1px solid #253156; padding:.4rem .5rem}
+.row{display:flex; gap:1rem; flex-wrap:wrap} .col{flex:1 1 320px}
+</style></head><body>
+<header><strong>GuateCloud — Django</strong> | <a href="/">Inicio</a> · <a href="/configurar/">Configurar</a> · <a href="/consumos/">Consumos</a> · <a href="/operaciones/">Operaciones</a> · <a href="/consultar/">Consultar</a> · <a href="/facturar/">Facturar</a> · <a href="/reportes/">Reportes</a> · <a href="/ayuda/">Ayuda</a></header>
+<div class="container">{% block content %}{% endblock %}</div>
+<footer><small>Proyecto 3 IPC2 — Frontend Django consumiendo API Flask</small></footer>
+</body></html>

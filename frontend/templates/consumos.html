@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="card"><h2>Enviar consumos (XML)</h2><form method="post" enctype="multipart/form-data">{% csrf_token %}<input type="file" name="archivo" accept=".xml" required> <button>Enviar</button></form>{% if ok %}<p>Procesados: <b>{{ procesados }}</b></p>{% elif msg %}<pre>{{ msg }}</pre>{% endif %}</div>{% endblock %}

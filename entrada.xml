@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entrada>
+  <listaRecursos>
+    <recurso id="1">
+      <nombre>Servidor Virtual</nombre>
+      <abreviatura>SV</abreviatura>
+      <metrica>Unidad</metrica>
+      <tipo>Hardware</tipo>
+      <valorXhora>5.00</valorXhora>
+    </recurso>
+    <recurso id="2">
+      <nombre>Base de Datos</nombre>
+      <abreviatura>BD</abreviatura>
+      <metrica>Unidad</metrica>
+      <tipo>Software</tipo>
+      <valorXhora>2.50</valorXhora>
+    </recurso>
+  </listaRecursos>
+
+  <listaCategorias>
+    <categoria id="1">
+      <nombre>Pequeña</nombre>
+      <descripcion>Configuración básica para pruebas</descripcion>
+      <cargaTrabajo>Baja</cargaTrabajo>
+      <listaConfiguraciones>
+        <configuracion id="1">
+          <nombre>Config Básica</nombre>
+          <descripcion>1 servidor + 1 base de datos</descripcion>
+          <recursosConfiguracion>
+            <recurso id="1">1</recurso>
+            <recurso id="2">1</recurso>
+          </recursosConfiguracion>
+        </configuracion>
+      </listaConfiguraciones>
+    </categoria>
+  </listaCategorias>
+
+  <listaClientes>
+    <cliente nit="1234567-9">
+      <nombre>Empresa Demo</nombre>
+      <usuario>demo_user</usuario>
+      <clave>1234</clave>
+      <direccion>Zona 1, Ciudad de Guatemala</direccion>
+      <correoElectronico>demo@correo.com</correoElectronico>
+      <listaInstancias>
+        <instancia id="1">
+          <idConfiguracion>1</idConfiguracion>
+          <nombre>Instancia Prueba</nombre>
+          <fechaInicio>01/10/2025</fechaInicio>
+          <estado>Vigente</estado>
+          <fechaFinal></fechaFinal>
+        </instancia>
+      </listaInstancias>
+    </cliente>
+  </listaClientes>
+</entrada>

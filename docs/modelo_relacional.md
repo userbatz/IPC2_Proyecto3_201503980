@@ -1,0 +1,11 @@
+# Modelo de datos (relacional)
+
+- recursos(id, nombre, abreviatura, metrica, tipo, valor_hora)
+- categorias(id, nombre, descripcion, carga_trabajo)
+- configuraciones(id, id_categoria, nombre, descripcion)
+- config_recursos(id_configuracion, id_recurso, cantidad)
+- clientes(nit, nombre, usuario, clave, direccion, correo)
+- instancias(id, nit, id_configuracion, nombre, fecha_inicio, estado, fecha_final)
+- consumos(idx, nit, id_instancia, horas, fecha_hora, facturado, id_factura)
+- facturas(id, nit, fecha, monto)
+- lineas_factura(id_factura, id_instancia, horas, subtotal)
